@@ -36,7 +36,7 @@ Job Title is single word (<10 characters)
 Even number experience
 Posting date between 2021–2023
 Contact Person contains at least one “e”
-Time-based visibility: 3 PM to 5 PM IS, While published to Tableau Public, time-based calculations may behave differently due to server time zone settings and UTC-based processing.
+Time-based visibility: 3 PM to 5 PM IST, While published to Tableau Public, time-based calculations may behave differently due to server time zone settings and UTC-based processing.
 
 Task 4: India vs Germany Job Comparison (Stacked Bar Chart)
 Comparison between India and Germany job postings
